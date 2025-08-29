@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+        <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="form.css" />
+  </head>
+  <body>
+          <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">ePortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="html.html">HTML</a>
+          <a class="nav-link" href="css.html">CSS</a>
+          <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+          <a class="nav-link" href="javascript.html">JavaScript</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+    <h2>About HTML</h2>
+    <p class="html">
+      HTML stands for HyperText Markup Language. It is the standard markup
+      language used to create web pages and define their structure and content
+      using tags such as headings, paragraphs, images, links, tables, lists, and
+      more. With only HTML, you can create a basic layout and organize content
+      on the page, such as placing images, creating forms, dividing sections, or
+      making navigation menus using buttons and links. 
+    </p>
+    <p>As you can see the
+      example where i have made a Register form by using HTML only.
+    </p>
+    <div class="form-container">
+      <h2>
+        Register
+        <form></form>
+      </h2>
+      <form id="form" action="">
+        <div class="form-control">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+          <br />
+          <small>Error message</small>
+        </div>
+        <br />
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" />
+          <br />
+          <small>Error message</small>
+        </div>
+        <br />
+        <div class="form-control">
+          <label for="age">Age: <span id="ageValue">18</span></label>
+          <input
+            type="range"
+            id="age"
+            name="age"
+            min="10"
+            max="60"
+            value="18"
+            required
+          />
+        </div>
+        <br />
+        <div class="form-control">
+          <label>Course</label>
+          <br />
+          <div class="radio-options">
+            <label ><input
+                type ="radio"
+                name="course"
+                value="Web Development"
+                required
+              />Web Development
+              </label>
+            <br />
+            <label
+              ><input type="radio" name="course" value="Python" /> Python</label
+            >
+            <br />
+            <label
+              ><input type="radio" name="course" value="Django" /> Django</label
+            >
+            <br />
+          </div>
+        </div>
+        <br />
+        <label for="comment">Message</label>
+        <br />
+        <textarea id="comment" name="user_comment" ...></textarea>
+        <br />
+        <br />
+        <div class="form-control">
+          <input type="checkbox" id="checkbox" />
+          <label for="checkbox">I agree with this terms and conditions.</label>
+          <br />
+          <small>Error message</small>
+          <br />
+        </div>
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+      <footer class="text-center mt-5 py-4 bg-dark text-white shadow-sm">
+    <p>© 2025 My ePortfolio | Designed with Bootstrap</p>
+    <div class="mt-2">
+      <a href="#" class="text-white me-2">Twitter</a>
+      <a href="#" class="text-white me-2">Instagram</a>
+      <a href="#" class="text-white">Facebook</a>
+    </div>
+  </footer>
+   <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
